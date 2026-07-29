@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://balsan-nightlife-note.best-samseong-hotplace.xyz/sitemap.xml
