@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://balsan-nightlife-note.best-samseong-hotplace.xyz/sitemap.xml
+
 Sitemap: https://balsan-nightlife-note.best-samseong-hotplace.xyz/sitemap-pages.xml
